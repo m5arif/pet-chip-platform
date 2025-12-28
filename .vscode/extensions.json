@@ -1,0 +1,11 @@
+{
+    "recommendations": [
+        "eg2.vscode-npm-script",
+        "googlecloudtools.cloudcode",
+        "ms-python.python",
+        "ms-vscode.js-debug",
+        "visualstudiotoolsforunity.vstuc",
+        "redhat.apache-camel-extension-pack",
+        "pleiades.java-extension-pack-jdk"
+    ]
+}

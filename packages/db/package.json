@@ -1,0 +1,8 @@
+{
+    "name": "@pet-chip/db",
+    "version": "0.0.0",
+    "exports": {
+        ".": "./index.ts",
+        "./schema": "./schema/index.ts"
+    }
+}

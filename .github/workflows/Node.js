@@ -1,4 +1,4 @@
-- name: Setup Node.js environment
+- name: Setup  environment
   
   uses: actions/setup-node@v6.1.0
   with:
